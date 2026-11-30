@@ -240,6 +240,10 @@ float get_swing_avg(int active_cycle, int swings){
         itrigdgere = 0;
         ttime += iloop;
         loops++;
+        if(debug == 5 ){
+          String mess =  String("swing time = ") + String(iloop,6) + String(" sec\r\n");
+          telnet.print(mess);
+        }
       }else{
         check_input();
       }
